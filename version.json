@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "2.21",
-  "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "notes": "v2.21：备忘提醒大升级——每条备忘可选提醒音效（内置铃声、狗叫或你的自定义音效）、响铃方式与时长，还能语音朗读内容（可关）；日期支持农历，跟网络时间、精确到分钟；备忘到点桌面狗跟着响铃做动作。桌面狗拖动改原生直达更跟手，长按狗新增六个动作（跳跃、转圈、歪头、点头、摇尾巴、打滚）。另含 v2.20 的自定义音效多存与拖动平滑；修复设置页试听被打断；启动更快、整体更流畅。",
+  "versionCode": 34,
+  "versionName": "2.23",
+  "notes": "v2.23：桌面狗交互调整——单击、双击、连点不再触发任何功能，平时点和拖都不会误碰；守护开关、打开应用和六个动作都收进长按菜单。另含打开代理时桌面狗防停顿与前台保活修复。",
   "size": 4102350,
-  "sha256": "6b996217dc011dcd1298344a482aad1f8db36a42babb032ea605c2e91ed19dc8"
+  "sha256": "aec8dc9c85e58fcd2fea4a09bd0f2d9f6115556ea812bbe5faf60ff2453fafb7",
+  "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk"
 }
