@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "2.12",
+  "versionCode": 24,
+  "versionName": "2.13",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "notes": "v2.12 新增更新内容提醒：从本版起，更新后首次打开会弹窗说明本版更新了什么功能。含 v2.11「后台隐藏」开关（设置页：从最近任务隐藏，桌面狗保留）。",
-  "size": 3971022,
-  "sha256": "2b736e91833250e2a66f5a5ba59bb61e1add4c8b7e67466c0089dfdcc093621d"
+  "notes": "v2.13 新增备忘提醒（设置页进入）：可自定义备忘，不重复/每天/每周，到点桌面狗叫并弹通知，可延后 10 分钟；闹钟按网络时间校正。另修后台更新检查：切回应用也会查新版、发现新版发通知、下载主源不通自动走镜像。",
+  "size": 3983310,
+  "sha256": "ffb28a2c7b90fbfdefe1f64accffc62547709f8dcac60445c5b12a8372c06f08"
 }
