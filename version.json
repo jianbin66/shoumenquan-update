@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "2.16",
+  "versionCode": 28,
+  "versionName": "2.17",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "notes": "v2.16 按中国市场优化：备忘网络时间同步增加淘宝、百度、码云三个内地时间源，自有域名不通时自动换源。含 v2.15 背景原图、v2.14 流畅度优化、v2.13 备忘提醒。",
-  "size": 3983310,
-  "sha256": "4fa969c323a1b907858bca8d824449a02772ed2226d5302322e6c27426f41660"
+  "notes": "v2.17 首页状态卡加动态小地球：蓝色地球缓慢自转，带数据链轨道，定位标记按实测出口位置落点，出口在哪标记跟到哪；界面“VPN”字样统一改成“代理”。小地球本地绘制、不联网、只在首页可见时才动，不影响流畅度。",
+  "size": 4065297,
+  "sha256": "808bbd3998e47ba9103a6372bd554b9055e64fd1932cb39ff5baef5719064405"
 }
