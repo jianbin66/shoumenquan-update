@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "2.17",
+  "versionCode": 29,
+  "versionName": "2.18",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "notes": "v2.17 首页状态卡加动态小地球：蓝色地球缓慢自转，带数据链轨道，定位标记按实测出口位置落点，出口在哪标记跟到哪；界面“VPN”字样统一改成“代理”。小地球本地绘制、不联网、只在首页可见时才动，不影响流畅度。",
+  "notes": "v2.18 代理切换板块流畅度专项优化：滑动时小地球自动让路、分页高度改为合并测量不再反复回流、代理图标提前备好、切换状态区高度固定不再跳动、背景模糊等滑动真正停稳才恢复。滑到代理页、点开下拉都更跟手。含 v2.17 动态小地球与“代理”字样统一。",
   "size": 4065297,
-  "sha256": "808bbd3998e47ba9103a6372bd554b9055e64fd1932cb39ff5baef5719064405"
+  "sha256": "2d81cefc59a81aba5a4d29b629d37b1f6b7b232d235798c3e5bc37129ec7d3c9"
 }
