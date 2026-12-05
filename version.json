@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "2.18",
+  "versionCode": 30,
+  "versionName": "2.19",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "notes": "v2.18 代理切换板块流畅度专项优化：滑动时小地球自动让路、分页高度改为合并测量不再反复回流、代理图标提前备好、切换状态区高度固定不再跳动、背景模糊等滑动真正停稳才恢复。滑到代理页、点开下拉都更跟手。含 v2.17 动态小地球与“代理”字样统一。",
-  "size": 4065297,
-  "sha256": "2d81cefc59a81aba5a4d29b629d37b1f6b7b232d235798c3e5bc37129ec7d3c9"
+  "notes": "v2.19 新增码云（Gitee）更新源：检查更新时自有域名、码云、GitHub 镜像多源一起查、取最新版本；下载安装包多源自动兜底，一个源下不动或校验不过自动换下一个源重下。国内检查和下载更新更稳更快。",
+  "size": 4069393,
+  "sha256": "b509122012ada2532ff6c795256a52770f672890645e44f3e47028aecbc70953"
 }
