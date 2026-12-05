@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "2.23",
-  "notes": "v2.23：桌面狗交互调整——单击、双击、连点不再触发任何功能，平时点和拖都不会误碰；守护开关、打开应用和六个动作都收进长按菜单。另含打开代理时桌面狗防停顿与前台保活修复。",
+  "versionCode": 35,
+  "versionName": "2.24",
+  "notes": "v2.24：点桌面狗一下，它会随机做一个动作（跳跃、转圈、歪头、点头、摇尾巴、打滚，随机出且不连着重复）；点按不带任何开关，不会误碰，守护开关和打开应用都在长按菜单里。",
   "size": 4102350,
-  "sha256": "aec8dc9c85e58fcd2fea4a09bd0f2d9f6115556ea812bbe5faf60ff2453fafb7",
+  "sha256": "fe6b2423007d8de253be634dab10e9de9f4250269cc43529c6a5ba8dd201d1f3",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk"
 }
