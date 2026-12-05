@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "2.10",
+  "versionCode": 22,
+  "versionName": "2.11",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "notes": "v2.10 修复检查更新：三个更新源全部查询、取最高版本（此前先答的源版本旧时会误报「已是最新版」）。含 v2.9 流畅度优化与 v2.8 双备用源。",
+  "notes": "v2.11 新增「后台隐藏」开关（设置页）：开后守门犬从最近任务列表消失，清后台划不到，桌面狗照常保留。含 v2.10 更新检查修复与 v2.9 流畅度优化。",
   "size": 3971022,
-  "sha256": "9b549cf0f99d24fd9f3e2d8f5cc796a12b1609c260fd304894484a33fd1839dc"
+  "sha256": "b86fd667931040414399fc1a52fc32b6aa89aceacb5468e908be32d27cc6e22a"
 }
