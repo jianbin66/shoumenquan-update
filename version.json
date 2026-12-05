@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "2.14",
+  "versionCode": 26,
+  "versionName": "2.15",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "notes": "v2.14 流畅度优化：备忘页缓存秒开、数据没变不重画，打开不再跳屏；所有页面切换更顺滑；自定义背景图按需加载，背景出现更快。含 v2.13 备忘提醒与后台更新检查修复。",
+  "notes": "v2.15 自定义背景改用原图：选图不再压缩，原图原样保存、画质不打折；显示用按屏幕分辨率生成的高清副本，加载快不卡顿。想换原图把背景图重新选一次即可。含 v2.14 流畅度优化、v2.13 备忘提醒。",
   "size": 3983310,
-  "sha256": "0ab3773276dbe41bf88d66a3a323ff55cf6978b289784b4d8a995cf9108d654a"
+  "sha256": "b12b9ddcf6012c47f1f6d8995fd530c19bad36b3eaa5ba831baf8740ec33565c"
 }
