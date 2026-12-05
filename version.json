@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "2.15",
+  "versionCode": 27,
+  "versionName": "2.16",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "notes": "v2.15 自定义背景改用原图：选图不再压缩，原图原样保存、画质不打折；显示用按屏幕分辨率生成的高清副本，加载快不卡顿。想换原图把背景图重新选一次即可。含 v2.14 流畅度优化、v2.13 备忘提醒。",
+  "notes": "v2.16 按中国市场优化：备忘网络时间同步增加淘宝、百度、码云三个内地时间源，自有域名不通时自动换源。含 v2.15 背景原图、v2.14 流畅度优化、v2.13 备忘提醒。",
   "size": 3983310,
-  "sha256": "b12b9ddcf6012c47f1f6d8995fd530c19bad36b3eaa5ba831baf8740ec33565c"
+  "sha256": "4fa969c323a1b907858bca8d824449a02772ed2226d5302322e6c27426f41660"
 }
