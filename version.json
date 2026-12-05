@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "2.10",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "notes": "v2.9 整体流畅度优化：首页分页拖动时暂停卡片背景模糊、位移写入按帧合并、取消每 3.5 秒的定时强制排版、分页高度只在切换时做动画。含 v2.8 双备用更新源与 v2.7 全部性能优化。",
+  "notes": "v2.10 修复检查更新：三个更新源全部查询、取最高版本（此前先答的源版本旧时会误报「已是最新版」）。含 v2.9 流畅度优化与 v2.8 双备用源。",
   "size": 3971022,
-  "sha256": "7a07bfdaab852d5bb29e6847d342cef5312a04477378d2780a76049c3daec709"
+  "sha256": "9b549cf0f99d24fd9f3e2d8f5cc796a12b1609c260fd304894484a33fd1839dc"
 }
