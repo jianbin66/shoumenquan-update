@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "2.24",
-  "notes": "v2.24：点桌面狗一下，它会随机做一个动作（跳跃、转圈、歪头、点头、摇尾巴、打滚，随机出且不连着重复）；点按不带任何开关，不会误碰，守护开关和打开应用都在长按菜单里。",
+  "versionCode": 36,
+  "versionName": "2.25",
+  "notes": "v2.25：修复代理拉锯与闪退——从桌面重启代理不再受限：出口连续两次测得不合规且相隔至少8秒才拦截，代理刚重启测不到出口先等约25秒复测；打开守门犬复核不再误杀代理；隧道启动改为先占前台再加载规则，修掉拦截后重启代理时守门犬被系统杀掉的闪退。",
   "size": 4102350,
-  "sha256": "fe6b2423007d8de253be634dab10e9de9f4250269cc43529c6a5ba8dd201d1f3",
+  "sha256": "dc0b1742aababe36b44658b14d78eca6fb5fc5713259e24c3a5378d3ef71f304",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk"
 }
