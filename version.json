@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "2.25",
-  "notes": "v2.25：修复代理拉锯与闪退——从桌面重启代理不再受限：出口连续两次测得不合规且相隔至少8秒才拦截，代理刚重启测不到出口先等约25秒复测；打开守门犬复核不再误杀代理；隧道启动改为先占前台再加载规则，修掉拦截后重启代理时守门犬被系统杀掉的闪退。",
-  "size": 4102350,
-  "sha256": "dc0b1742aababe36b44658b14d78eca6fb5fc5713259e24c3a5378d3ef71f304",
+  "versionCode": 53,
+  "versionName": "2.42",
+  "notes": "v2.42：恢复上一版狗（v2.40）——爪子和屁股后边的毛回到上一版的样子，后腿有肉；坐姿去掉，常态是站立，不再坐下。",
+  "size": 17516878,
+  "sha256": "ae60cf66f11e8b27be6df0eb546e95f7822bff680c52d330d7528d98807a6436",
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk"
 }
