@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "2.42",
-  "notes": "v2.42：恢复上一版狗（v2.40）——爪子和屁股后边的毛回到上一版的样子，后腿有肉；坐姿去掉，常态是站立，不再坐下。",
-  "size": 17516878,
-  "sha256": "ae60cf66f11e8b27be6df0eb546e95f7822bff680c52d330d7528d98807a6436",
-  "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk"
+  "notes": "v2.43：换上新的 3d柴犬，替代老的 3D 狗；站岗恢复常态站立；广告拦截升级，UC 广告和跳转拉回更管用。",
+  "sha256": "696cc25f95a2d9bc1dadc2fdb641163ca4c64a9456174fe1fbc76953e046d3f9",
+  "size": 19471012,
+  "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
+  "versionCode": 54,
+  "versionName": "2.43"
 }
