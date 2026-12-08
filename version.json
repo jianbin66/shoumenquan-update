@@ -1,8 +1,8 @@
 {
-  "notes": "v2.45：反逆向加固，更新源加密；防 hook 和篡改响应加强。",
-  "sha256": "b64ccf10a5b79608283a1f36eabbb96469c7cd32d66eff60682f957a4d79aa67",
-  "size": 19503780,
+  "notes": "v2.48：修复重大漏洞，建议更新。",
+  "sha256": "b08da615feca43ac66a4ea0530e014b1afe7944483ebb0bf91794c2bd9be7f41",
+  "size": 19507876,
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "versionCode": 56,
-  "versionName": "2.45"
+  "versionCode": 59,
+  "versionName": "2.48"
 }
