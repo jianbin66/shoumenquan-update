@@ -1,8 +1,8 @@
 {
-  "notes": "v2.44：隐私守护授权识别更快；审计和广告检测加了进度条；直连模式隐藏名单页；切回不再卡屏闪动。",
-  "sha256": "f6c7bd4f24b52e5f25c8ea2872b5a0f2e589a5d3fd2d082408be4b477be59f1d",
-  "size": 19499684,
+  "notes": "v2.45：反逆向加固，更新源加密；防 hook 和篡改响应加强。",
+  "sha256": "b64ccf10a5b79608283a1f36eabbb96469c7cd32d66eff60682f957a4d79aa67",
+  "size": 19503780,
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "versionCode": 55,
-  "versionName": "2.44"
+  "versionCode": 56,
+  "versionName": "2.45"
 }
