@@ -1,8 +1,8 @@
 {
-  "notes": "v2.43：换上新的 3d柴犬，替代老的 3D 狗；站岗恢复常态站立；广告拦截升级，UC 广告和跳转拉回更管用。",
-  "sha256": "696cc25f95a2d9bc1dadc2fdb641163ca4c64a9456174fe1fbc76953e046d3f9",
-  "size": 19471012,
+  "notes": "v2.44：隐私守护授权识别更快；审计和广告检测加了进度条；直连模式隐藏名单页；切回不再卡屏闪动。",
+  "sha256": "f6c7bd4f24b52e5f25c8ea2872b5a0f2e589a5d3fd2d082408be4b477be59f1d",
+  "size": 19499684,
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "versionCode": 54,
-  "versionName": "2.43"
+  "versionCode": 55,
+  "versionName": "2.44"
 }
