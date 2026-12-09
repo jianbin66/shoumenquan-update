@@ -1,8 +1,8 @@
 {
-  "notes": "v2.48：修复重大漏洞，建议更新。",
-  "sha256": "b08da615feca43ac66a4ea0530e014b1afe7944483ebb0bf91794c2bd9be7f41",
-  "size": 19507876,
+  "notes": "v2.49：直连黑洞独立；切回代理提醒启动外部代理。建议更新。",
+  "sha256": "24bf93effb0d602fca568ddd26618b76e189bb5692fd86f9fe1c6a818c022ece",
+  "size": 19511972,
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "versionCode": 59,
-  "versionName": "2.48"
+  "versionCode": 60,
+  "versionName": "2.49"
 }
