@@ -1,8 +1,8 @@
 {
-  "notes": "v2.48：修复重大漏洞，建议更新。",
-  "sha256": "21400d53dccf6daac591aa942a85bf3c406915cb1dddde0e45c9ee546e3472a2",
+  "notes": "v2.49：拦截时响报警声，建议更新。",
+  "sha256": "c8846e7956792a9df5dd03189e537a5124026c189bcb663a6933cf13802f41f6",
   "size": 19511972,
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "versionCode": 59,
-  "versionName": "2.48"
+  "versionCode": 60,
+  "versionName": "2.49"
 }
