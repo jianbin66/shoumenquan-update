@@ -1,6 +1,6 @@
 {
   "notes": "v2.50：修复与 FlClash 双向干扰，监控轮询自适应，新增运行日志可导出。",
-  "sha256": "f0eb9fba34141639f4e99395210544f9619a5721dcd3c96e3916fb2247e4062e",
+  "sha256": "7bb00ff1c8be431facd3276338039f870448974a3e15034c37275d3dddd90763",
   "size": 19532452,
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
   "versionCode": 61,
