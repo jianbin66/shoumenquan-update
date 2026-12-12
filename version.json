@@ -1,8 +1,8 @@
 {
   "notes": "v2.7：桌面狗一键回中心、自设定中心位置，3D狗加载自动重试。",
-  "sha256": "97418d3c82256c5199324691407e31089706c67b3f78f7efef4f11c38cc2f52b",
+  "sha256": "bae50b18438ce7761a150cdc701e5ea4a2397bb822a96f664929132864521ddb",
   "size": 19536548,
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "versionCode": 64,
+  "versionCode": 65,
   "versionName": "2.7"
 }
