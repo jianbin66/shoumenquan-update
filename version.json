@@ -1,8 +1,8 @@
 {
-  "notes": "v2.50：修复与 FlClash 双向干扰，监控轮询自适应，新增运行日志可导出。",
-  "sha256": "7bb00ff1c8be431facd3276338039f870448974a3e15034c37275d3dddd90763",
-  "size": 19532452,
+  "notes": "v2.51：桌面狗新增一键回中心，可自设定中心位置。",
+  "sha256": "3d220cedabbdcc852e2fff3268cd461c8d20294b36b3e3b89bd4a29ba3d034ca",
+  "size": 19536548,
   "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
-  "versionCode": 61,
-  "versionName": "2.50"
+  "versionCode": 62,
+  "versionName": "2.51"
 }
