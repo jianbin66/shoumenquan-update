@@ -2,7 +2,13 @@
   "notes": "v2.7：桌面狗一键回中心、自设定中心位置，修复3D狗加载。",
   "sha256": "7fa83baa3d1360931dcf597abedbe28ea80dbabee03282ac3b1c089b267e04bd",
   "size": 19536548,
-  "url": "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk",
+  "url": "https://cdn.jsdelivr.net/gh/jianbin66/shoumenquan-update@main/shoumenquan.apk",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/jianbin66/shoumenquan-update@main/shoumenquan.apk",
+    "https://update.liujianbin.ccwu.cc/shoumenquan.apk",
+    "https://gitee.com/jianbin75688/shoumenquan-update/raw/master/shoumenquan.apk",
+    "https://raw.githubusercontent.com/jianbin66/shoumenquan-update/main/shoumenquan.apk"
+  ],
   "versionCode": 66,
   "versionName": "2.7"
 }
